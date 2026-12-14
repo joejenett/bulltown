@@ -32,9 +32,9 @@ var simpleRSSPlugin = (function() {
 			for (var i = 0; i < data.items.length; i++) {
 				var e = data.items[i];
 				var tempNode = document.createElement('div');
-				var template = '<' + titleWrapper + '><a href="' + e.link + '">' + e.title + '</a></' + titleWrapper + '>' + e.content;
+				var template = '<' + titleWrapper + '><a href="' + e.link + '">' + e.title + '</a></' + titleWrapper + '>';
 				if (addLink === 'false') {
-					template = '<' + titleWrapper + '>' + e.title + '</' + titleWrapper + '>' + e.content;
+					template = '<' + titleWrapper + '>' + e.title + '</' + titleWrapper + '>';
 				}
 				if (i < max) {
 					
