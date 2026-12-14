@@ -25,7 +25,7 @@ ul, ul li {
 		<li><a href="https://atabook.org/">Atabook</a>: Provider of our guestbook.</li>
 		<li><a href="https://bukmark.club/directory/"><small>BUKMARK CLUB</small></a>: ...a “directory of 353 wonderful websites that provide a curated collection of bookmarks and/or links to other websites.”</li>
 		<li><a href="https://indieweb.org/">IndieWeb</a>: Yes!</li>
-		<li><a href="https://github.com/burned-salmon">burned-salmon (Miss Moss) at GitHub</a>: It turns out the person behind webgardens also developed a nifty way to update Neocities sites via GitHub.</li>
+		<li><a href="https://github.com/burned-salmon">burned-salmon (Samantha B, formerly known as Miss Moss) at GitHub</a>: It turns out the person behind webgardens also developed a nifty way to update Neocities sites via GitHub.</li>
 		<li><a href="https://dimden.dev/"><small>DIMDEN</small></a>: The cool programmer from Ukraine who created <a href="https://dimden.dev/navlinkads/">NavLink Ads!</a></li>
 		<li><a href="https://noelboss.github.io/featherlight/">Featherlight.js</a>: An excellent lighbox gallery script.</li>
 		<li><a href="https://github.com/joejenett">GitHub</a>: I’d never keep up with updating my sites without ’em!</li>
