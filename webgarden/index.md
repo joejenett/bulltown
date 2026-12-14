@@ -31,7 +31,7 @@ iframe {
 <div id="mypot">
 	<iframe title="bulltown" src="https://bulltown.joejenett.com/webgarden.html" width="250" height="250" scrolling="no"></iframe>
 	<div style="min-width:232px;min-height:232px;max-width:232px;max-height:232px;border:1px solid #440303;border-radius:12px;position:relative;float:left;margin:24px;padding:9px;font-size:.95em;">
-		<p>Thanks to <a href="https://missmoss.neocities.org/">miss moss</a> for coming up with this wonderful concept!
+		<p>Thanks to <a href="https://justbecaws.neocities.org/">Corv</a> for coming up with this wonderful concept!
 		</p>
 		<p>
 			<label for="potcode"><textarea id="potcode">&lt;iframe src="https://bulltown.joejenett.com/webgarden.html" width="250" height="250" scrolling="no" style="border:3px solid #fdf9ec;border-radius:15px;"&gt;&lt;/iframe&gt;</textarea></label>
@@ -45,7 +45,7 @@ iframe {
 </div>
 				
 <div id="others-pots">
-<iframe title="missmoss" src="https://missmoss.neocities.org/webgarden" height="250" width="250" scrolling="no" style="border:3px solid green;"></iframe>
+<iframe title="Corv, previously known as miss moss" src="https://justbecaws.neocities.org/webgarden.html" height="250" width="250" scrolling="no" style="border:3px solid #5d98de;"></iframe>
 <iframe src="https://slushienova.neocities.org/webgarden" height="250px" width="250px" scrolling="no" style="border:3px solid #02abe4;"></iframe>
 <iframe src="https://oleracea.neocities.org/webgarden.html" height="250px" width="250px" scrolling="no" loading="lazy"  style="border:3px solid green;"></iframe> 
 <iframe src="https://lakestheguy.neocities.org/webgarden" height="250px" width="250px" scrolling="no" style="border:3px solid blue;"></iframe>
@@ -96,5 +96,6 @@ iframe {
 <iframe title="prophetesque" src="https://prophetesque.gay/webgarden" scrolling="no" height="250" width="250" style="border:3px solid #21f8f6;padding-right:2px;padding-bottom:2px;background-color:#21f8f6;"></iframe>
 <iframe title="superkirbylover" src="https://superkirbylover.neocities.org/webgarden" scrolling="no" height="238" width="238" style="border:3px solid #5c4532;background-color:#5c4532;padding-right:14px;padding-bottom:14px;"></iframe>
 <iframe title="epic1" src="https://epic1.neocities.org/webgarden" height="250" width="250" scrolling="no" style="border:3px solid #ccc;padding:2px;"></iframe>
+<iframe style="width: 250px; height: 250px; border-style: none; border-radius: 10px;" src="https://houseinthewoods.neocities.org/webgarden.html" scrolling="no" loading="lazy"></iframe>
 </div>
 						
