@@ -24,13 +24,13 @@ iframe {
 }
 </style>
 
-<div style="margin-top:12px;">
+<div id="wg-wrap">
 <h2>webgarden</h2>
 <p style="font-weight:400;">External links open in a new tab or window, based on your browser settings.</p>
 <h3>my pot:</h3>
 <div id="mypot">
 	<iframe title="bulltown" src="https://bulltown.joejenett.com/webgarden.html" width="250" height="250" scrolling="no"></iframe>
-	<div style="min-width:232px;min-height:232px;max-width:232px;max-height:232px;border:1px solid #440303;border-radius:12px;position:relative;float:left;margin:24px;padding:9px;font-size:.95em;">
+	<div id="mossy">
 		<p>Thanks to <a href="https://justbecaws.neocities.org/">Corv</a> for coming up with this wonderful concept!
 		</p>
 		<p>
@@ -40,7 +40,7 @@ iframe {
 				
 </div>
 </div>
-<div style="clear:both;position:relative;top:24px;margin-bottom:36px;">
+<div id="op-wrap">
 <h3>others’ pots:</h3>
 </div>
 				

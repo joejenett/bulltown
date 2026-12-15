@@ -8,6 +8,39 @@ body {
 	background-color: #1f1917;
 	color:#300202;
 }
+#wg-wrap {
+	margin-top:12px;
+	margin-left:16px;
+}
+#op-wrap {
+	clear:both;
+	position:relative;
+	top:24px;
+	margin-bottom:36px;
+	margin-left:30px;
+} 
+#mossy {
+	min-width:232px;
+	min-height:232px;
+	max-width:232px;
+	max-height:232px;
+	border:1px solid #440303;
+	border-radius:12px;
+	position:relative;
+	float:left;
+	left:10px;
+	margin:24px;
+	padding:9px;
+	font-size:.95em;
+	top:4px;
+}
+#others-pots, #mypot {
+	padding-left:28px;
+}
+#mypot iframe, #mossy {
+	position:relative;
+	left:-10px;
+}
 .clear {
 	clear:both;
 }
@@ -1232,9 +1265,7 @@ div#reasons img {
 	position:relative;
 	top:12px;
 }
-#others-pots, #mypot {
-	padding-left:28px;
-}
+
 
 @media only screen and (max-width:768px) {
 	#buttonwall {
@@ -1308,7 +1339,7 @@ div#reasons img {
 		font-size:18px;
 	}
 	#others-pots, #mypot {
-		padding-left:28px;
+		padding-left:40px;
 	}
 	.announce {
 		display:block;
@@ -1441,6 +1472,9 @@ div#reasons img {
 	#buttonwall {
 		padding: 20px 26px 20px 46px;
 	}
+	#others-pots, #mypot {
+		padding-left:30px;
+	}
 	#colorclub {
 		padding:26px 36px 38px 36px;
 	}
@@ -1524,6 +1558,14 @@ div#reasons img {
 	.pbuttonwall {
 		padding:0 0 0 10px;	
 	}
+	#mypot iframe, #mossy {
+		position:relative;
+		left:-24px;
+	}
+	#others-pots iframe {
+		position:relative;
+		left:-14px;
+	}
 }
 
 @media only screen and (max-width:390px) {
@@ -1572,4 +1614,12 @@ div#reasons img {
 		padding:0;
 		margin-left:-8px;	
 	}	
+	#mypot iframe, #mossy {
+		position:relative;
+		left:-30px;
+	}
+	#others-pots iframe {
+		position:relative;
+		left:-16px;
+	}
 }
