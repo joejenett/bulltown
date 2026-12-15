@@ -8,6 +8,16 @@ body {
 	background-color: #1f1917;
 	color:#300202;
 }
+#colorclub {
+	display:flex;
+	background-color:#f5f3ee;
+	font-size:.9em;
+	text-align: center;
+	border:1px solid #a28181;
+	border-radius:10px;
+	margin:18px 40px 72px 40px;
+	padding:26px 48px 38px 78px;
+}
 #wg-wrap {
 	margin-top:12px;
 	margin-left:16px;
@@ -953,16 +963,6 @@ h3 {
 	padding:40px 42px 40px 53px;	
 }
 
-#colorclub {
-	display:flex;
-	background-color:#f5f3ee;
-	font-size:.9em;
-	text-align: center;
-	border:1px solid #a28181;
-	border-radius:10px;
-	margin:18px 40px 72px 40px;
-	padding:26px 48px 38px 48px;
-}
 #button-wall {
 	text-align:center;
 	margin:36px 50px;
@@ -1275,11 +1275,11 @@ div#reasons img {
 		display:none;
 	}
 }
-@media only screen and (max-width:679px) {
+/*@media only screen and (max-width:679px) {
 	#colorclub {
 		padding: 12px;
 	}
-}
+}*/
 @media only screen and (max-width:600px) {
 	#buttonwall {
 		padding: 40px 34px;
@@ -1306,6 +1306,9 @@ div#reasons img {
 	}
 	.pbuttonwall {
 		padding:0 0 0 95px;	
+	}
+	#colorclub {
+		padding:26px 20px 38px 50px;
 	}
 }
 @media only screen and (max-width:540px) {
@@ -1476,7 +1479,7 @@ div#reasons img {
 		padding-left:30px;
 	}
 	#colorclub {
-		padding:26px 36px 38px 36px;
+		padding:26px 26px 38px 32px;
 	}
 	#buttsep {
 	margin:0 24px 0 0;
@@ -1496,7 +1499,7 @@ div#reasons img {
 		margin:0 6px 0 -6px;
 	}
 	#colorclub {
-		padding:26px 36px 38px 36px;
+		padding:26px 16px 38px 26px;
 	}
 	.stamprow {
 		position:relative;
@@ -1511,7 +1514,7 @@ div#reasons img {
 		padding: 20px 40px;
 	}
 	#colorclub {
-		padding:26px 30px 38px 38px;
+		padding:26px 10px 38px 28px;
 	}
 	#stampwall { 
 		padding:40px 38px;
@@ -1547,7 +1550,7 @@ div#reasons img {
 		max-width:110px;	
 	}
 	#colorclub {
-		padding:26px 24px 38px 34px;
+		padding:26px 18px 38px 22px;
 	}
 	#page {
 		overflow:hidden scroll;
@@ -1594,7 +1597,7 @@ div#reasons img {
 		max-width: 100px;
 	}
 	#colorclub {
-		padding:26px 16px 38px 20px;
+		padding:26px 6px 38px 10px;
 	}
 	#stampwall { 
 		padding:40px 32px;
