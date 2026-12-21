@@ -1362,7 +1362,7 @@ div#reasons img {
 		margin:1px;
 	}*/
 	#buttonwall-home {
-		padding:40px 10px 40px 46px;
+		padding:40px 10px 40px 56px;
 	}
 	#play-gif, #stop-gif {
 		position:relative;
@@ -1370,7 +1370,7 @@ div#reasons img {
 	}
 	#buttonwall {
 		margin:18px auto 72px auto;
-		padding:24px 48px 24px 48px;
+		padding:24px 18px 24px 58px;
 	}
 	#hcard-container {
 		max-width: 85%;
@@ -1474,6 +1474,9 @@ div#reasons img {
 @media only screen and (max-width:440px) {
 	#buttonwall {
 		padding: 20px 26px 20px 46px;
+	}
+	#buttonwall-home {
+		padding:40px 20px 40px 46px;
 	}
 	#others-pots, #mypot {
 		padding-left:30px;
